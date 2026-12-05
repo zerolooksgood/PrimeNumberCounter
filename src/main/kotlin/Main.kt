@@ -116,7 +116,7 @@ fun splitWorkload(start: Int, end: Int, chunks: Int): List<IntRange> {
     result.add(chunkStart.toInt()..end)
 
     stopwatch.stop()
-    println("Calculated and balanced workload in ${stopwatch.start()}, total chunks: $chunks")
+    println("Calculated and balanced workload in ${stopwatch.timeElapsed()}, total chunks: $chunks")
 
     return result
 }
